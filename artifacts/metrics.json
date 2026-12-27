@@ -1,0 +1,113 @@
+{
+  "primary_pr_auc": 0.016204424103737604,
+  "secondary_roc_auc": 0.6152159244264507,
+  "default_threshold": 0.9950429201126099,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "confusion_matrix": [
+    [
+      988,
+      0
+    ],
+    [
+      12,
+      0
+    ]
+  ],
+  "threshold_tradeoff": [
+    {
+      "threshold": 0.1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "top_k_alerts": [
+    {
+      "top_k_fraction": 0.01,
+      "alerts": 10,
+      "frauds_caught": 0,
+      "precision": 0.0
+    },
+    {
+      "top_k_fraction": 0.05,
+      "alerts": 50,
+      "frauds_caught": 2,
+      "precision": 0.04
+    },
+    {
+      "top_k_fraction": 0.1,
+      "alerts": 100,
+      "frauds_caught": 4,
+      "precision": 0.04
+    }
+  ],
+  "average_fraud_loss": 18297.061666666657,
+  "review_cost": 5.0,
+  "cost_benefit": [
+    {
+      "threshold": 0.1,
+      "prevented_loss": 0.0,
+      "review_cost": 0.0,
+      "net_benefit": 0.0,
+      "true_positives": 0
+    },
+    {
+      "threshold": 0.3,
+      "prevented_loss": 0.0,
+      "review_cost": 0.0,
+      "net_benefit": 0.0,
+      "true_positives": 0
+    },
+    {
+      "threshold": 0.5,
+      "prevented_loss": 0.0,
+      "review_cost": 0.0,
+      "net_benefit": 0.0,
+      "true_positives": 0
+    },
+    {
+      "threshold": 0.7,
+      "prevented_loss": 0.0,
+      "review_cost": 0.0,
+      "net_benefit": 0.0,
+      "true_positives": 0
+    },
+    {
+      "threshold": 0.9,
+      "prevented_loss": 0.0,
+      "review_cost": 0.0,
+      "net_benefit": 0.0,
+      "true_positives": 0
+    }
+  ],
+  "recommended_threshold": 0.9950429201126099,
+  "recommended_threshold_reason": "Selected threshold 0.9950 as the training-only threshold maximizing F1 (approximately 1.0000).",
+  "row_count": 1000,
+  "fraud_count": 12
+}

@@ -1,0 +1,21 @@
+{
+  "rows_before": 5000,
+  "rows_after": 5000,
+  "dropped_duplicates": 0,
+  "dropped_invalid": 0,
+  "imputed_columns": {},
+  "column_mapping": {
+    "transaction_id": "transaction_id",
+    "timestamp": "step (synthetic elapsed hours)",
+    "amount": "amount",
+    "customer_id": "nameOrig",
+    "merchant_id": "nameDest",
+    "payment_channel": "channel",
+    "device_type": null,
+    "ip_country": null,
+    "old_balance": "oldbalanceOrg",
+    "new_balance": "newbalanceOrg",
+    "is_fraud": "isFraud"
+  },
+  "cleaning_scope": "Dataset-level medians are used only to identify/remove invalid rows; no modeling statistics are used here."
+}

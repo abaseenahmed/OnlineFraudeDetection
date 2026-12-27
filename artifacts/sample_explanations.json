@@ -1,0 +1,62 @@
+[
+  {
+    "risk_probability": 0.00027581609901972115,
+    "top_features": [
+      {
+        "name": "payment_channel_IBFT",
+        "contribution": 0.0070975195526900535,
+        "explanation": "payment channel IBFT increased this transaction's fraud risk."
+      },
+      {
+        "name": "hour",
+        "contribution": -0.0019521807831734373,
+        "explanation": "hour decreased this transaction's fraud risk."
+      },
+      {
+        "name": "payment_channel_Mobile",
+        "contribution": 0.0018445581188186889,
+        "explanation": "payment channel Mobile increased this transaction's fraud risk."
+      }
+    ]
+  },
+  {
+    "risk_probability": 0.00027581609901972115,
+    "top_features": [
+      {
+        "name": "hour",
+        "contribution": -0.005773296611824696,
+        "explanation": "hour decreased this transaction's fraud risk."
+      },
+      {
+        "name": "payment_channel_ATM",
+        "contribution": -0.004114883647527925,
+        "explanation": "payment channel ATM decreased this transaction's fraud risk."
+      },
+      {
+        "name": "payment_channel_IBFT",
+        "contribution": -0.002375312683132507,
+        "explanation": "payment channel IBFT decreased this transaction's fraud risk."
+      }
+    ]
+  },
+  {
+    "risk_probability": 0.00027581609901972115,
+    "top_features": [
+      {
+        "name": "hour",
+        "contribution": -0.005227422922017374,
+        "explanation": "hour decreased this transaction's fraud risk."
+      },
+      {
+        "name": "avg_amount_last_7d",
+        "contribution": 0.0034498905589066394,
+        "explanation": "avg amount last 7d increased this transaction's fraud risk."
+      },
+      {
+        "name": "log_amount",
+        "contribution": -0.0029485133609037425,
+        "explanation": "log amount decreased this transaction's fraud risk."
+      }
+    ]
+  }
+]

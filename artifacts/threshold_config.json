@@ -1,0 +1,8 @@
+{
+  "recommended_threshold": 0.9950429201126099,
+  "reason": "Selected threshold 0.9950 as the training-only threshold maximizing F1 (approximately 1.0000).",
+  "model_type": "XGBClassifier",
+  "scale_pos_weight": 5.0,
+  "training_cv_pr_auc": 1.0,
+  "trained_at": "2026-12-27T18:32:17.596841+00:00"
+}
